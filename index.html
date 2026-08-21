@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Brief Mailer</title>
+<style>
+  body{max-width:720px;margin:0 auto;padding:48px 24px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.75;color:#1c1915;background:#fdfcfa}
+  h1{font-size:28px;margin:0 0 8px}
+  h2{font-size:18px;margin:36px 0 8px}
+  p,li{font-size:15px}
+  .sub{color:#6b6459;margin:0 0 32px}
+  a{color:#8a2820}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid #e5e1d8;font-size:13px;color:#8f887d}
+</style>
+</head>
+<body>
+<h1>Daily Brief Mailer</h1>
+<p class="sub">A personal, single-user automation tool that emails a daily news digest.</p>
+
+<h2>What it does</h2>
+<p>Once a day, a script running on the owner's own computer collects publicly available technology and security news, formats it into an HTML digest, and sends that digest by email from the owner's Gmail account to an address the owner has chosen.</p>
+
+<h2>Who uses it</h2>
+<p>One person &mdash; the owner of the Google account it authenticates with. It is not a product or a service, has no other users, and offers no sign-up, login, or public interface of any kind.</p>
+
+<h2>Why it needs Gmail access</h2>
+<p>The digest is sent through the Gmail API from the owner's own account. The automated daily job does nothing but send. The same tool can also, <em>only when the owner manually asks it to</em>, search, read, label, or tidy messages in the owner's own mailbox &mdash; this is why the requested permissions are broader than send-only. Details are in the <a href="./privacy.html">Privacy Policy</a>.</p>
+
+<footer>Personal project</footer>
+</body>
+</html>
